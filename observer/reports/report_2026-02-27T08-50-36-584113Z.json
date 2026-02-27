@@ -1,0 +1,168 @@
+{
+  "timestamp": "2026-02-27T08:50:36.583013+00:00",
+  "user_query": "give me insights on career health scores",
+  "supabase": {
+    "raw_response": [
+      {
+        "id": 57,
+        "created_at": "2026-02-27T08:50:11.834268+00:00",
+        "Questions": "now show the bottom 5 instead",
+        "Answers": "# Bottom 5 Departments by Career Health Score at Qube\n\nBased on the current dataset, here are the departments with the lowest career health scores:\n\n## Rankings\n\n| Rank | Department | Career Health Score |\n|------|-----------|---------------------|\n| 1 | Moviebuff | 44.44 |\n| 2 | Immersive Audio - Sales | 55.56 |\n| 2 | Information Technology | 55.56 |\n| 4 | QCN - Operations | 60.19 |\n| 5 | Content Billing | 60.61 |\n\n## Key Insights\n\n**Critical Concern - Moviebuff Department:**\n- Significantly underperforming with a score of 44.44, which is **11 points below** the next lowest departments\n- This represents a critical gap requiring immediate attention\n- The score suggests less than half of career health indicators are being met\n\n**Tied Second-Lowest Performance:**\n- Both **Immersive Audio - Sales** and **Information Technology** share identical scores of 55.56\n- These departments are performing at just over half capacity on career health metrics\n\n**Relative Performance Gap:**\n- There's a **16-point spread** between the lowest (Moviebuff at 44.44) and the 5th lowest (Content Billing at 60.61)\n- Even the \"best\" of the bottom 5 (Content Billing) is only achieving 60.61, indicating systemic career health challenges across these departments\n\n## Recommended Focus Areas\n\nThese five departments should be prioritized for:\n- Career development program interventions\n- Growth opportunity assessments\n- Skills development initiatives\n- Retention risk evaluation\n- Manager effectiveness reviews\n\nThe particularly low score in Moviebuff warrants immediate investigation into specific career health barriers affecting that team."
+      }
+    ],
+    "response_type": "APIResponse[TypeVar]",
+    "row_count": 1
+  },
+  "llm": {
+    "input": "SYSTEM:\nYou are a query correction assistant for a business analytics chatbot. Your only job is to fix typos, spelling mistakes, and grammatical errors in the user's question while keeping the original intent and meaning completely intact. Do NOT add, remove, or change any analytical intent. Do NOT answer the question. Return ONLY the corrected question as plain text. If the question is already correct, return it unchanged.\n\nMESSAGES:\n[{'role': 'user', 'content': 'give me insights on career health scores'}]",
+    "output": "Give me insights on career health scores.",
+    "model": "claude-sonnet-4-5-20250929"
+  },
+  "cognitive_trace": {
+    "structural_analysis": {
+      "response_type": "APIResponse[TypeVar]",
+      "row_count": 1,
+      "columns": [
+        "id",
+        "created_at",
+        "Questions",
+        "Answers"
+      ],
+      "numeric_fields": [
+        "id"
+      ],
+      "categorical_fields": [
+        "created_at",
+        "Questions",
+        "Answers"
+      ]
+    },
+    "semantic_analysis": {
+      "metric_type": "numeric",
+      "domain": "unknown",
+      "aggregation_level": "record"
+    },
+    "prompt_analysis": {
+      "system_prompt": "You are a query correction assistant for a business analytics chatbot. Your only job is to fix typos, spelling mistakes, and grammatical errors in the user's question while keeping the original intent and meaning completely intact. Do NOT add, remove, or change any analytical intent. Do NOT answer the question. Return ONLY the corrected question as plain text. If the question is already correct, return it unchanged.",
+      "user_prompt": "give me insights on career health scores",
+      "data_injected": {
+        "raw_response": [
+          {
+            "id": 57,
+            "created_at": "2026-02-27T08:50:11.834268+00:00",
+            "Questions": "now show the bottom 5 instead",
+            "Answers": "# Bottom 5 Departments by Career Health Score at Qube\n\nBased on the current dataset, here are the departments with the lowest career health scores:\n\n## Rankings\n\n| Rank | Department | Career Health Score |\n|------|-----------|---------------------|\n| 1 | Moviebuff | 44.44 |\n| 2 | Immersive Audio - Sales | 55.56 |\n| 2 | Information Technology | 55.56 |\n| 4 | QCN - Operations | 60.19 |\n| 5 | Content Billing | 60.61 |\n\n## Key Insights\n\n**Critical Concern - Moviebuff Department:**\n- Significantly underperforming with a score of 44.44, which is **11 points below** the next lowest departments\n- This represents a critical gap requiring immediate attention\n- The score suggests less than half of career health indicators are being met\n\n**Tied Second-Lowest Performance:**\n- Both **Immersive Audio - Sales** and **Information Technology** share identical scores of 55.56\n- These departments are performing at just over half capacity on career health metrics\n\n**Relative Performance Gap:**\n- There's a **16-point spread** between the lowest (Moviebuff at 44.44) and the 5th lowest (Content Billing at 60.61)\n- Even the \"best\" of the bottom 5 (Content Billing) is only achieving 60.61, indicating systemic career health challenges across these departments\n\n## Recommended Focus Areas\n\nThese five departments should be prioritized for:\n- Career development program interventions\n- Growth opportunity assessments\n- Skills development initiatives\n- Retention risk evaluation\n- Manager effectiveness reviews\n\nThe particularly low score in Moviebuff warrants immediate investigation into specific career health barriers affecting that team."
+          }
+        ],
+        "response_type": "APIResponse[TypeVar]",
+        "row_count": 1
+      },
+      "final_prompt": "SYSTEM:\nYou are a query correction assistant for a business analytics chatbot. Your only job is to fix typos, spelling mistakes, and grammatical errors in the user's question while keeping the original intent and meaning completely intact. Do NOT add, remove, or change any analytical intent. Do NOT answer the question. Return ONLY the corrected question as plain text. If the question is already correct, return it unchanged.\n\nMESSAGES:\n[{'role': 'user', 'content': 'give me insights on career health scores'}]"
+    },
+    "transformation_detection": {
+      "operations_detected": [
+        "ranking",
+        "sorting"
+      ]
+    },
+    "metric_reconstruction": {
+      "mean_id": 57.0,
+      "max_id": 57.0,
+      "min_id": 57.0,
+      "variance_id": 0.0,
+      "ranking": [
+        {
+          "created_at": "2026-02-27T08:50:11.834268+00:00",
+          "id": 57.0
+        }
+      ],
+      "ranking_basis": {
+        "category_field": "created_at",
+        "metric_field": "id"
+      }
+    },
+    "justification_mapping": {
+      "mappings": []
+    },
+    "reasoning_trace": {
+      "steps": [
+        "LLM detected numeric fields in Supabase response.",
+        "LLM detected categorical grouping fields.",
+        "LLM interpreted primary metric type as numeric.",
+        "LLM likely applied ranking.",
+        "LLM likely applied sorting.",
+        "Independent metric reconstruction produced ranked results for validation."
+      ]
+    },
+    "derivation_trace": {
+      "mathematical_operations": [
+        "mean",
+        "min/max detection"
+      ],
+      "formulas_detected": [
+        {
+          "formula_name": "mean",
+          "formula_expression": "mean = sum(values) / count(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "max",
+          "formula_expression": "max(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "min",
+          "formula_expression": "min(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        }
+      ],
+      "formula_reconstructions": [
+        {
+          "formula_name": "mean",
+          "formula_expression": "mean = sum(values) / count(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "max",
+          "formula_expression": "max(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "min",
+          "formula_expression": "min(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        }
+      ],
+      "logical_derivations": [],
+      "inference_rules": [],
+      "derivation_confidence": [
+        {
+          "formula": "mean",
+          "confidence": 0.98
+        },
+        {
+          "formula": "min/max detection",
+          "confidence": 0.9
+        }
+      ]
+    }
+  }
+}

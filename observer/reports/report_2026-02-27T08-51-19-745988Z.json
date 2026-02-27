@@ -1,0 +1,293 @@
+{
+  "timestamp": "2026-02-27T08:51:19.744829+00:00",
+  "user_query": "Company: Qube\nQuestion type: insights\nUser asked: give me insights on career health scores\nAnswer summary (first 300 chars): # Career Health Insights for Qube\n\n## Overall Performance Summary\n\n**Average Career Health Score: 74.4/100**\n- This indicates a moderately strong career health environment across Qube\n- Significant variation exists (std dev: 19.0), suggesting inconsistent experiences across departments and categorie\n\nGenerate 3 follow-up questions:",
+  "supabase": {
+    "raw_response": [
+      {
+        "id": 57,
+        "created_at": "2026-02-27T08:50:11.834268+00:00",
+        "Questions": "now show the bottom 5 instead",
+        "Answers": "# Bottom 5 Departments by Career Health Score at Qube\n\nBased on the current dataset, here are the departments with the lowest career health scores:\n\n## Rankings\n\n| Rank | Department | Career Health Score |\n|------|-----------|---------------------|\n| 1 | Moviebuff | 44.44 |\n| 2 | Immersive Audio - Sales | 55.56 |\n| 2 | Information Technology | 55.56 |\n| 4 | QCN - Operations | 60.19 |\n| 5 | Content Billing | 60.61 |\n\n## Key Insights\n\n**Critical Concern - Moviebuff Department:**\n- Significantly underperforming with a score of 44.44, which is **11 points below** the next lowest departments\n- This represents a critical gap requiring immediate attention\n- The score suggests less than half of career health indicators are being met\n\n**Tied Second-Lowest Performance:**\n- Both **Immersive Audio - Sales** and **Information Technology** share identical scores of 55.56\n- These departments are performing at just over half capacity on career health metrics\n\n**Relative Performance Gap:**\n- There's a **16-point spread** between the lowest (Moviebuff at 44.44) and the 5th lowest (Content Billing at 60.61)\n- Even the \"best\" of the bottom 5 (Content Billing) is only achieving 60.61, indicating systemic career health challenges across these departments\n\n## Recommended Focus Areas\n\nThese five departments should be prioritized for:\n- Career development program interventions\n- Growth opportunity assessments\n- Skills development initiatives\n- Retention risk evaluation\n- Manager effectiveness reviews\n\nThe particularly low score in Moviebuff warrants immediate investigation into specific career health barriers affecting that team."
+      }
+    ],
+    "response_type": "APIResponse[TypeVar]",
+    "row_count": 1
+  },
+  "llm": {
+    "input": "SYSTEM:\nYou are a helpful assistant for a business analytics chatbot. Given the user's question and the answer just provided, generate exactly 3 short follow-up questions the user is most likely to ask next. Questions must be specific to the data and company context. Return ONLY a JSON array of 3 strings. No explanation. No markdown. Example: [\"Which department has the lowest score?\", \"Break it down by grade\", \"Show trend over time\"]\n\nMESSAGES:\n[{'role': 'user', 'content': 'Company: Qube\\nQuestion type: insights\\nUser asked: give me insights on career health scores\\nAnswer summary (first 300 chars): # Career Health Insights for Qube\\n\\n## Overall Performance Summary\\n\\n**Average Career Health Score: 74.4/100**\\n- This indicates a moderately strong career health environment across Qube\\n- Significant variation exists (std dev: 19.0), suggesting inconsistent experiences across departments and categorie\\n\\nGenerate 3 follow-up questions:'}]",
+    "output": "```json\n[\"Which departments have the lowest career health scores?\", \"What factors are contributing to the 19 point variation in scores?\", \"How do career health scores compare across different employee levels?\"]\n```",
+    "model": "claude-sonnet-4-5-20250929"
+  },
+  "cognitive_trace": {
+    "structural_analysis": {
+      "response_type": "APIResponse[TypeVar]",
+      "row_count": 1,
+      "columns": [
+        "id",
+        "created_at",
+        "Questions",
+        "Answers"
+      ],
+      "numeric_fields": [
+        "id"
+      ],
+      "categorical_fields": [
+        "created_at",
+        "Questions",
+        "Answers"
+      ]
+    },
+    "semantic_analysis": {
+      "metric_type": "numeric",
+      "domain": "employee engagement",
+      "aggregation_level": "department"
+    },
+    "prompt_analysis": {
+      "system_prompt": "You are a helpful assistant for a business analytics chatbot. Given the user's question and the answer just provided, generate exactly 3 short follow-up questions the user is most likely to ask next. Questions must be specific to the data and company context. Return ONLY a JSON array of 3 strings. No explanation. No markdown. Example: [\"Which department has the lowest score?\", \"Break it down by grade\", \"Show trend over time\"]",
+      "user_prompt": "Company: Qube\nQuestion type: insights\nUser asked: give me insights on career health scores\nAnswer summary (first 300 chars): # Career Health Insights for Qube\n\n## Overall Performance Summary\n\n**Average Career Health Score: 74.4/100**\n- This indicates a moderately strong career health environment across Qube\n- Significant variation exists (std dev: 19.0), suggesting inconsistent experiences across departments and categorie\n\nGenerate 3 follow-up questions:",
+      "data_injected": {
+        "raw_response": [
+          {
+            "id": 57,
+            "created_at": "2026-02-27T08:50:11.834268+00:00",
+            "Questions": "now show the bottom 5 instead",
+            "Answers": "# Bottom 5 Departments by Career Health Score at Qube\n\nBased on the current dataset, here are the departments with the lowest career health scores:\n\n## Rankings\n\n| Rank | Department | Career Health Score |\n|------|-----------|---------------------|\n| 1 | Moviebuff | 44.44 |\n| 2 | Immersive Audio - Sales | 55.56 |\n| 2 | Information Technology | 55.56 |\n| 4 | QCN - Operations | 60.19 |\n| 5 | Content Billing | 60.61 |\n\n## Key Insights\n\n**Critical Concern - Moviebuff Department:**\n- Significantly underperforming with a score of 44.44, which is **11 points below** the next lowest departments\n- This represents a critical gap requiring immediate attention\n- The score suggests less than half of career health indicators are being met\n\n**Tied Second-Lowest Performance:**\n- Both **Immersive Audio - Sales** and **Information Technology** share identical scores of 55.56\n- These departments are performing at just over half capacity on career health metrics\n\n**Relative Performance Gap:**\n- There's a **16-point spread** between the lowest (Moviebuff at 44.44) and the 5th lowest (Content Billing at 60.61)\n- Even the \"best\" of the bottom 5 (Content Billing) is only achieving 60.61, indicating systemic career health challenges across these departments\n\n## Recommended Focus Areas\n\nThese five departments should be prioritized for:\n- Career development program interventions\n- Growth opportunity assessments\n- Skills development initiatives\n- Retention risk evaluation\n- Manager effectiveness reviews\n\nThe particularly low score in Moviebuff warrants immediate investigation into specific career health barriers affecting that team."
+          }
+        ],
+        "response_type": "APIResponse[TypeVar]",
+        "row_count": 1
+      },
+      "final_prompt": "SYSTEM:\nYou are a helpful assistant for a business analytics chatbot. Given the user's question and the answer just provided, generate exactly 3 short follow-up questions the user is most likely to ask next. Questions must be specific to the data and company context. Return ONLY a JSON array of 3 strings. No explanation. No markdown. Example: [\"Which department has the lowest score?\", \"Break it down by grade\", \"Show trend over time\"]\n\nMESSAGES:\n[{'role': 'user', 'content': 'Company: Qube\\nQuestion type: insights\\nUser asked: give me insights on career health scores\\nAnswer summary (first 300 chars): # Career Health Insights for Qube\\n\\n## Overall Performance Summary\\n\\n**Average Career Health Score: 74.4/100**\\n- This indicates a moderately strong career health environment across Qube\\n- Significant variation exists (std dev: 19.0), suggesting inconsistent experiences across departments and categorie\\n\\nGenerate 3 follow-up questions:'}]"
+    },
+    "transformation_detection": {
+      "operations_detected": [
+        "ranking",
+        "comparison",
+        "min detection",
+        "sorting"
+      ]
+    },
+    "metric_reconstruction": {
+      "mean_id": 57.0,
+      "max_id": 57.0,
+      "min_id": 57.0,
+      "variance_id": 0.0,
+      "ranking": [
+        {
+          "created_at": "2026-02-27T08:50:11.834268+00:00",
+          "id": 57.0
+        }
+      ],
+      "ranking_basis": {
+        "category_field": "created_at",
+        "metric_field": "id"
+      }
+    },
+    "justification_mapping": {
+      "mappings": [
+        {
+          "statement": "```json\n[\"Which departments have the lowest career health scores",
+          "supported_by": {
+            "created_at": "2026-02-27T08:50:11.834268+00:00",
+            "id": 57.0
+          }
+        }
+      ]
+    },
+    "reasoning_trace": {
+      "steps": [
+        "LLM detected numeric fields in Supabase response.",
+        "LLM detected categorical grouping fields.",
+        "LLM interpreted primary metric type as numeric.",
+        "LLM inferred aggregation level around department.",
+        "LLM likely applied ranking.",
+        "LLM likely applied comparison.",
+        "LLM likely applied min detection.",
+        "LLM likely applied sorting.",
+        "Independent metric reconstruction produced ranked results for validation."
+      ]
+    },
+    "derivation_trace": {
+      "mathematical_operations": [
+        "mean",
+        "mode",
+        "sum",
+        "standard deviation",
+        "ranking formula",
+        "min/max detection"
+      ],
+      "formulas_detected": [
+        {
+          "formula_name": "mean",
+          "formula_expression": "mean = sum(values) / count(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "mode",
+          "formula_expression": "mode(values)",
+          "result": [
+            57.0
+          ],
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "sum",
+          "formula_expression": "sum(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "standard_deviation",
+          "formula_expression": "std = sqrt(variance(values))",
+          "result": 0.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "max",
+          "formula_expression": "max(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "min",
+          "formula_expression": "min(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "ranking",
+          "formula_expression": "sorted(values, descending=True)",
+          "result": "ranked_output",
+          "input_values": [
+            57.0
+          ],
+          "ranked_output": [
+            {
+              "created_at": "2026-02-27T08:50:11.834268+00:00",
+              "id": 57.0
+            }
+          ]
+        }
+      ],
+      "formula_reconstructions": [
+        {
+          "formula_name": "mean",
+          "formula_expression": "mean = sum(values) / count(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "mode",
+          "formula_expression": "mode(values)",
+          "result": [
+            57.0
+          ],
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "sum",
+          "formula_expression": "sum(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "standard_deviation",
+          "formula_expression": "std = sqrt(variance(values))",
+          "result": 0.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "max",
+          "formula_expression": "max(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "min",
+          "formula_expression": "min(values)",
+          "result": 57.0,
+          "values_used": [
+            57.0
+          ]
+        },
+        {
+          "formula_name": "ranking",
+          "formula_expression": "sorted(values, descending=True)",
+          "result": "ranked_output",
+          "input_values": [
+            57.0
+          ],
+          "ranked_output": [
+            {
+              "created_at": "2026-02-27T08:50:11.834268+00:00",
+              "id": 57.0
+            }
+          ]
+        }
+      ],
+      "logical_derivations": [
+        {
+          "logic_type": "min_detection",
+          "formula_expression": "min(values)",
+          "result": 57.0
+        }
+      ],
+      "inference_rules": [
+        {
+          "inference_rule": "score > 80 = strong performance",
+          "applied_to": 57.0,
+          "conclusion": "2026-02-27T08:50:11.834268+00:00 is strong"
+        }
+      ],
+      "derivation_confidence": [
+        {
+          "formula": "mean",
+          "confidence": 0.98
+        },
+        {
+          "formula": "mode",
+          "confidence": 0.92
+        },
+        {
+          "formula": "sum",
+          "confidence": 0.55
+        },
+        {
+          "formula": "standard deviation",
+          "confidence": 0.55
+        },
+        {
+          "formula": "ranking formula",
+          "confidence": 0.97
+        },
+        {
+          "formula": "min/max detection",
+          "confidence": 0.9
+        }
+      ]
+    }
+  }
+}
